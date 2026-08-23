@@ -10,9 +10,9 @@ The application interprets the request, determines the relevant items, and prepa
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-### 💬 Conversational Shopping
+###  Conversational Shopping
 
 Users can interact with the application using natural language instead of traditional product filters.
 
@@ -35,11 +35,11 @@ Sure! I've prepared a shopping list for you:
 - School ID Card Holder
 ```
 
-### 🛍️ Automatic Cart Generation
+###  Automatic Cart Generation
 
 The system converts the user's requirement into a structured list of products and prepares the shopping cart automatically.
 
-### 🧠 Intent-Based Product Recommendations
+###  Intent-Based Product Recommendations
 
 The AI understands the context behind a request rather than simply matching keywords.
 
@@ -57,7 +57,7 @@ can result in recommendations such as:
 * Pens
 * Sticky notes
 
-### 🔄 Conversational Interaction
+###  Conversational Interaction
 
 Users can refine their requirements through follow-up messages.
 
@@ -75,13 +75,13 @@ AI:
 Done. Your cart has been updated.
 ```
 
-### 🛒 Dynamic Shopping Cart
+###  Dynamic Shopping Cart
 
 Products can be added, removed, or modified based on conversational instructions.
 
 ---
 
-# 🏗️ System Architecture
+# System Architecture
 
 ```text
                    ┌─────────────────────┐
@@ -117,7 +117,7 @@ Products can be added, removed, or modified based on conversational instructions
 
 ---
 
-# 🛠️ Tech Stack
+#  Tech Stack
 
 ## Backend
 
@@ -156,7 +156,7 @@ Products can be added, removed, or modified based on conversational instructions
 
 
 
-# 🚀 How It Works
+#  How It Works
 
 ### 1. User Provides a Requirement
 
@@ -202,7 +202,7 @@ The cart can then be updated accordingly.
 
 ---
 
-# 🔌 API
+#  API
 
 ### Send Chat Message
 
@@ -225,7 +225,7 @@ The application uses H2 for development and Ollama as the local AI model provide
 
 ---
 
-# 🐳 Running with Docker
+#  Running with Docker
 
 Build and start the application using:
 
@@ -245,7 +245,7 @@ http://localhost:5173
 
 ---
 
-# 💻 Running Locally
+#  Running Locally
 
 ## Backend
 
@@ -277,7 +277,7 @@ The frontend communicates with the backend through the REST API.
 
 ---
 
-# 🤖 Ollama Setup
+#  Ollama Setup
 
 Install Ollama and make sure the required model is available locally.
 
@@ -313,7 +313,7 @@ Cart Generation
 
 ---
 
-# 🔐 Design Considerations
+#  Design Considerations
 
 * RESTful backend architecture
 * Separation of frontend and backend
@@ -325,7 +325,7 @@ Cart Generation
 
 ---
 
-# 📈 Future Improvements
+#  Future Improvements
 
 * Product catalog integration
 * Real-time product search
@@ -342,7 +342,7 @@ Cart Generation
 
 ---
 
-# 👩‍💻 Author
+#  Author
 
 **Priyanshi**
 
@@ -352,7 +352,7 @@ Built as a full-stack AI application exploring the integration of:
 
 ---
 
-## ⭐ Project Highlights
+##  Project Highlights
 
 > **Describe what you need. Let AI build your cart.**
 
